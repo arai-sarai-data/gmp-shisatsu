@@ -1,0 +1,31 @@
+{
+ "repo": "arai-sarai-data/gmp-shisatsu",
+ "title": "製薬工場の無菌トラブル記録",
+ "title_en": "Sterility Problems at Drug Plants",
+ "short": "製薬工場の無菌トラブル記録",
+ "short_en": "Sterility Problems at Drug Plants",
+ "tagline": "無菌性の欠如や微生物汚染で回収された薬は、どの会社・どの国のものが多いのか。FDAの回収記録と査察の指摘事項から、無菌製造のトラブルを数えました。",
+ "tagline_en": "Which companies and countries have the most drug recalls for sterility failures or contamination? Counted from FDA recall records and inspection findings.",
+ "color": "#364fc7",
+ "hashtags": [
+  "GMP",
+  "医薬品の品質"
+ ],
+ "langs": [
+  "ja",
+  "en"
+ ],
+ "search": {
+  "placeholder": "会社名・国で検索",
+  "placeholder_en": "Search"
+ },
+ "about": {
+  "what": "米国FDAの医薬品回収の記録（openFDA）と、FDAが年度ごとに公表する査察での指摘事項（医薬品、条項別の件数）を使い、無菌製造に関する回収と指摘を集計します。",
+  "method": "無菌・汚染関連の回収＝回収理由に無菌性・微生物・エンドトキシン・異物などの語を含むもの。無菌関連の指摘＝21 CFR 211.113(b) など無菌製造に関する条項。",
+  "notes": [
+   "指摘があったことは、製品が危険であることを直ちに意味しません。",
+   "会社名の照合には誤りが残る可能性があります。"
+  ]
+ },
+ "contact": "arai-sarai-data@proton.me"
+}
