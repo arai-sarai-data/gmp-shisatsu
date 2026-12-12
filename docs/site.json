@@ -13,7 +13,10 @@
  ],
  "langs": [
   "ja",
-  "en"
+  "en",
+  "zh",
+  "ko",
+  "es"
  ],
  "search": {
   "placeholder": "会社名・国で検索",
@@ -27,5 +30,14 @@
    "会社名の照合には誤りが残る可能性があります。"
   ]
  },
- "contact": "arai-sarai-data@proton.me"
+ "contact": "arai-sarai-data@proton.me",
+ "title_zh": "制药厂无菌问题记录",
+ "tagline_zh": "因无菌缺陷或微生物污染被召回的药品，哪些公司、哪些国家最多？根据FDA召回记录和检查发现进行统计。",
+ "short_zh": "制药厂无菌问题记录",
+ "title_ko": "제약 공장 무균 문제 기록",
+ "tagline_ko": "무균성 결여나 미생물 오염으로 회수된 약은 어느 회사・어느 나라가 많은가. FDA 회수 기록과 사찰 지적으로 집계.",
+ "short_ko": "제약 공장 무균 문제 기록",
+ "title_es": "Problemas de esterilidad en plantas farmacéuticas",
+ "tagline_es": "¿Qué empresas y países acumulan más retiradas de fármacos por falta de esterilidad o contaminación? Datos de retiradas e inspecciones de la FDA.",
+ "short_es": "Problemas de esterilidad en plantas farmacéuticas"
 }
